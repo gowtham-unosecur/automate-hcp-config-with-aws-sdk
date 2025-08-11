@@ -1,0 +1,26 @@
+{
+  "name": "automate-hcp-config-with-aws-sdk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gowtham-unosecur/automate-hcp-config-with-aws-sdk.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gowtham-unosecur/automate-hcp-config-with-aws-sdk/issues"
+  },
+  "homepage": "https://github.com/gowtham-unosecur/automate-hcp-config-with-aws-sdk#readme",
+  "dependencies": {
+    "@aws-sdk/client-cloudwatch-logs": "^3.864.0",
+    "@aws-sdk/client-iam": "^3.864.0",
+    "dotenv": "^17.2.1"
+  }
+}

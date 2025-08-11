@@ -1,0 +1,5 @@
+// @desc - node related configurations
+node_modules
+
+// @desc - environment variables
+.env
